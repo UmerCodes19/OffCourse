@@ -1,0 +1,25 @@
+{
+  "shortcuts": "Keyboard Shortcuts",
+  "description": "Quick actions to navigate and study faster",
+  "resetToDefaults": "Reset to Defaults",
+  "confirmReset": "Reset all keyboard shortcuts back to default?",
+  "confirmResetTitle": "Reset Shortcuts",
+  "confirm": "Reset",
+  "cancel": "Cancel",
+  "conflictError": "This shortcut is already in use",
+  "conflictHint": "Choose a different key combination",
+  "pressKey": "Press keys...",
+
+  "category": {
+    "notebook": "Course Management",
+    "panel": "Panels",
+    "chat": "Q&A & Inquiries",
+    "editor": "Notes & Study Studio"
+  },
+
+  "createNotebook": "Add New Course",
+  "closeNotebook": "Close Course",
+  "toggleKnowledgeBase": "Toggle Materials Panel",
+  "toggleCreativeSpace": "Toggle Studio Panel",
+  "saveNote": "Save Note"
+}

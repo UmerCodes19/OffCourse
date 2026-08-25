@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Subtle warm elevation shadow -->
+    <filter id="icon-shadow" x="-8%" y="-8%" width="120%" height="120%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#4A3423" flood-opacity="0.12" />
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#4A3423" flood-opacity="0.08" />
+    </filter>
+
+    <clipPath id="squircle-clip">
+      <rect x="64" y="64" width="896" height="896" rx="200" ry="200" />
+    </clipPath>
+  </defs>
+
+  <!-- Squircle Base with Paper Background (#FBF3E9) -->
+  <g filter="url(#icon-shadow)">
+    <rect x="64" y="64" width="896" height="896" rx="200" ry="200" fill="#FBF3E9" />
+    <rect x="64" y="64" width="896" height="896" rx="200" ry="200" fill="none" stroke="#E6D8C5" stroke-width="8" />
+  </g>
+
+  <!-- Monogram Glyph: "OC" in Sora 700 letterforms -->
+  <!-- "O" in Ink (#4A3423) & "C" in Terracotta (#C05A2C) -->
+  <g transform="translate(180, 290)">
+    <!-- Letter 'O' (Ink #4A3423) -->
+    <path d="M 180 0 
+             C 290 0, 360 85, 360 220 
+             C 360 355, 290 440, 180 440 
+             C 70 440, 0 355, 0 220 
+             C 0 85, 70 0, 180 0 Z 
+             M 180 96 
+             C 126 96, 92 148, 92 220 
+             C 92 292, 126 344, 180 344 
+             C 234 344, 268 292, 268 220 
+             C 268 148, 234 96, 180 96 Z" 
+          fill="#4A3423" />
+
+    <!-- Letter 'C' (Terracotta #C05A2C) -->
+    <path d="M 640 102 
+             C 610 38, 545 0, 465 0 
+             C 355 0, 285 85, 285 220 
+             C 285 355, 355 440, 465 440 
+             C 545 440, 610 402, 640 338 
+             L 556 292 
+             C 538 332, 502 344, 465 344 
+             C 411 344, 377 292, 377 220 
+             C 377 148, 411 96, 465 96 
+             C 502 96, 538 108, 556 148 
+             Z" 
+          fill="#C05A2C" />
+  </g>
+</svg>
