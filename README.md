@@ -157,18 +157,6 @@ For schema development only, Drizzle Kit commands are also available: `pnpm db:g
 
 ---
 
-## Design & Brand Documentation
-
-OffCourse follows a warm **Paper & Ink** visual system (`#FBF3E9` paper, `#4A3423` ink, `#C05A2C` terracotta, `#2B211A` dark espresso) documented in detail across:
-
-- [PRODUCT.md](PRODUCT.md) — Product thesis, user situations, and principles
-- [DESIGN.md](DESIGN.md) — Locked design tokens, color rules, and component specs
-- [docs/brand/BRAND_PHILOSOPHY.md](docs/brand/BRAND_PHILOSOPHY.md) — Brand mood and emotional journey
-- [docs/brand/DESIGN_SYSTEM.md](docs/brand/DESIGN_SYSTEM.md) — Typography and surface system
-- [docs/brand/VOICE_COPY_GUIDE.md](docs/brand/VOICE_COPY_GUIDE.md) — Microcopy guidelines
-
----
-
 ## Attribution & License
 
 - **Upstream Base**: OffCourse builds upon [KnowNote](https://github.com/MrSibe/KnowNote) by **MrSibe**, preserving its core Electron/SQLite-vec foundation while evolving the **Paper & Ink** study-journal experience, branding, and workflows.
